@@ -60,5 +60,5 @@ const testCases = [
 ]
 
 test.each(testCases)('gcd(%i, %i) = %i', (x, y, expected) => {
-  expect(gcd(x, y)).toBe(expected)
+  expect(gcd(x, y)).toBe(BigInt(expected))
 })
