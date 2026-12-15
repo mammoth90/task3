@@ -1,6 +1,6 @@
-import lcm from './lcm.js'
+import lcm from '../lcm.js'
 export default function handler (req, res) {
 const {x, y } = req.query
 
-res.end(lcm(x,y))
+res.end(String(lcm(x,y)))
 }
