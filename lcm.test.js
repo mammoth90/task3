@@ -123,6 +123,6 @@ test.each(nanCases)('lcm(%p, %p) = NaN', (x, y) => {
   expect(lcm(x, y)).toBe('NaN')
 })
 
-test.skip.each(performanceCases)('lcm(%p, %p) = %p', (x, y, expected) => {
+test.each(performanceCases)('lcm(%p, %p) = %p', (x, y, expected) => {
   expect(lcm(x, y)).toBe(expected)
 })
