@@ -1,7 +1,7 @@
 {
   "rewrites": [
     {
-      "source": "/",
+      "source": "/mamontov_max90_mail_ru",
       "destination": "/api"
     }
   ]
